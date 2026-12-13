@@ -10,7 +10,7 @@ const operators = z.enum(["equals", "notEquals", "contains", "notContains", "inc
 const readOnly = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true };
 
 export function createServer(client: SearchConsoleClient): McpServer {
-  const server = new McpServer({ name: "google-search-console", version: "0.1.0" });
+  const server = new McpServer({ name: "google-search-console", version: "0.1.1" });
 
   server.registerTool(
     "list_properties",

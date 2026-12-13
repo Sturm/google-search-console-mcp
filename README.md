@@ -22,7 +22,7 @@ This server does not submit or delete sitemaps, and it does not inspect URLs. UR
 4. Point the server at the key file with an absolute path:
 
 ```sh
-GSC_SERVICE_ACCOUNT_FILE=/absolute/path/to/service-account.json npx -y github:Sturm/google-search-console-mcp#v0.1.0
+GSC_SERVICE_ACCOUNT_FILE=/absolute/path/to/service-account.json npx -y github:Sturm/google-search-console-mcp#v0.1.1
 ```
 
 The property string must match Search Console. A URL-prefix property looks like `https://example.com/`. A domain property looks like `sc-domain:example.com`.

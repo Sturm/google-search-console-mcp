@@ -1,6 +1,6 @@
 # Privacy
 
-`google-search-console-mcp` version 0.1.0 runs on the computer where you start it. It is a local stdio program.
+`google-search-console-mcp` version 0.1.1 runs on the computer where you start it. It is a local stdio program.
 
 What it reads:
 

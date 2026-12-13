@@ -6,7 +6,7 @@ const searchTypes = z.enum(["web", "image", "video", "news", "discover", "google
 const operators = z.enum(["equals", "notEquals", "contains", "notContains", "includingRegex", "excludingRegex"]);
 const readOnly = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true };
 export function createServer(client) {
-    const server = new McpServer({ name: "google-search-console", version: "0.1.0" });
+    const server = new McpServer({ name: "google-search-console", version: "0.1.1" });
     server.registerTool("list_properties", {
         description: "List the Search Console properties this service account can read. Each property is a site URL such as https://example.com/ or sc-domain:example.com.",
         inputSchema: {},

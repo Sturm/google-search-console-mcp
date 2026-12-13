@@ -1,14 +1,15 @@
 {
   "name": "google-search-console-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read-only MCP server for Google Search Console performance data and sitemaps.",
   "type": "module",
   "license": "MIT",
   "author": "Hubert Rządziński",
   "bin": {
-    "google-search-console-mcp": "./dist/index.js"
+    "google-search-console-mcp": "./bin/google-search-console-mcp.js"
   },
   "files": [
+    "bin",
     "dist",
     "README.md",
     "LICENSE",

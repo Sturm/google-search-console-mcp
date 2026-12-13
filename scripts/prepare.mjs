@@ -15,4 +15,6 @@ const result = spawnSync(process.execPath, [join(root, "node_modules", "typescri
   cwd: root,
   stdio: "inherit",
 });
-process.exit(result.status ?? 1);
+if (result.status !== 0) process.exit(result.status ?? 1);
+const shebang = spawnSync(process.execPath, [join(root, "scripts", "shebang.mjs")], { cwd: root, stdio: "inherit" });
+process.exit(shebang.status ?? 1);

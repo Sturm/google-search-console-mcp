@@ -1,6 +1,6 @@
 # Terms
 
-`google-search-console-mcp` version 0.1.0 is free software under the MIT license in [LICENSE](LICENSE).
+`google-search-console-mcp` version 0.1.1 is free software under the MIT license in [LICENSE](LICENSE).
 
 The program only reads Search Console data. You are responsible for the Google Cloud project, the service account key, and the Search Console users you add. Keep the JSON key on your computer and do not commit it.
 
